@@ -49,8 +49,8 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-- **Name:** ASHFAK N 
-- **Register No:**  212225230022
+- **Name:** MOHAMMED JASITH J
+- **Register No:**  212225230180
 
 ## Program
 
